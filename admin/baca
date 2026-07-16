@@ -1,0 +1,8 @@
+Link yang harus dibuka
+Buka di browser:
+
+http://localhost/showroom_mobil/
+Jika ingin langsung ke admin dashboard:
+
+http://localhost/showroom_mobil/admin/dasboard.php
+Folder aplikasi yang benar adalah htdocs/showroom_mobil,
